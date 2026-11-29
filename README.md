@@ -19,6 +19,7 @@ darioml22, Taggerkov, and Mario Cuéllar.
   specification, and the reference resolver
 - **Proof of concept:** [GitLab Pages](https://xrqr-d3574c.gitlab.io/), the static resolver the
   shipped main list trusts, with two codes to scan
+- **Example video:** [YouTube](https://youtu.be/DBckqWgo8uo)
 
 ## Third-Party Code
 
